@@ -1,0 +1,9 @@
+{
+  "name": "Serenity AI Companion",
+  "description": "An emotionally intelligent companion that provides guidance, medical info, and comfort with a sweet voice and live interaction capabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
